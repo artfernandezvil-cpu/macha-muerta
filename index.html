@@ -333,6 +333,8 @@
         }
 
     </style>
+    <link rel="stylesheet" href="archivo.css">
+    <link rel="icon" href="imagenes/logo-bn.webp">
 
 </head>
 
@@ -351,14 +353,15 @@
     <a href="#inicio" class="nav-logo">
 
         <img
-            src="imagenes/logo.png"
+            src="imagenes/logo-bn.webp"
             alt="Macha Muerta"
         >
 
     </a>
 
 
-    <div class="nav-links">
+    <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="secciones">Menú</button>
+    <div class="nav-links" id="secciones">
 
         <a href="#historia">HISTORIA</a>
 
@@ -387,7 +390,7 @@
     <div class="hero-background">
 
         <img
-            src="imagenes/fotobanda.JPG"
+            src="imagenes/formacion.webp"
             alt="Macha Muerta"
         >
 
@@ -399,14 +402,14 @@
 
     <div class="hero-content">
 
-        <div class="hero-logo">
+        <h1 class="hero-logo">
 
             <img
-                src="imagenes/logo.png"
+                src="imagenes/logo-bn.webp"
                 alt="Macha Muerta"
             >
 
-        </div>
+        </h1>
 
 
         <div class="hero-years">
@@ -1396,8 +1399,7 @@
 
 
     <h2>
-        CINCO<br>
-        DISCOS.
+        Cinco discos.
     </h2>
 
 
@@ -1407,14 +1409,7 @@
         <article class="record-card">
 
 
-            <div class="record-cover">
-
-                <img
-                    src="imagenes/elolordelsistema1999.jpeg"
-                    alt="El Olor del Sistema"
-                >
-
-            </div>
+            <a class="record-cover" href="imagenes/elolordelsistema1999.jpeg" aria-label="Ampliar portada de El Olor del Sistema"><img loading="lazy" src="imagenes/elolordelsistema1999.jpeg" alt="El Olor del Sistema"></a>
 
 
             <div class="record-info">
@@ -1438,14 +1433,7 @@
         <article class="record-card">
 
 
-            <div class="record-cover">
-
-                <img
-                    src="imagenes/urbeconfunde2003.jpeg"
-                    alt="Urbe Confunde"
-                >
-
-            </div>
+            <a class="record-cover" href="imagenes/urbeconfunde2003.jpeg" aria-label="Ampliar portada de Urbe Confunde"><img loading="lazy" src="imagenes/urbeconfunde2003.jpeg" alt="Urbe Confunde"></a>
 
 
             <div class="record-info">
@@ -1469,14 +1457,7 @@
         <article class="record-card">
 
 
-            <div class="record-cover">
-
-                <img
-                    src="imagenes/ojosestresados2008.jpeg"
-                    alt="Ojos Estresados"
-                >
-
-            </div>
+            <a class="record-cover" href="imagenes/ojosestresados2008.jpeg" aria-label="Ampliar portada de Ojos Estresados"><img loading="lazy" src="imagenes/ojosestresados2008.jpeg" alt="Ojos Estresados"></a>
 
 
             <div class="record-info">
@@ -1500,14 +1481,7 @@
         <article class="record-card">
 
 
-            <div class="record-cover">
-
-                <img
-                    src="imagenes/sociedademusicossiniestros2018.jpeg"
-                    alt="Sociedad de Músicos Siniestros"
-                >
-
-            </div>
+            <a class="record-cover" href="imagenes/sociedademusicossiniestros2018.jpeg" aria-label="Ampliar portada de Sociedad de Músicos Siniestros"><img loading="lazy" src="imagenes/sociedademusicossiniestros2018.jpeg" alt="Sociedad de Músicos Siniestros"></a>
 
 
             <div class="record-info">
@@ -1531,14 +1505,7 @@
         <article class="record-card">
 
 
-            <div class="record-cover">
-
-                <img
-                    src="imagenes/sangrenueva2022.jpg"
-                    alt="Sangre Nueva para Nuestras Viejas Derrotas"
-                >
-
-            </div>
+            <a class="record-cover" href="imagenes/sangrenueva2022.jpg" aria-label="Ampliar portada de Sangre Nueva para Nuestras Viejas Derrotas"><img loading="lazy" src="imagenes/sangrenueva2022.jpg" alt="Sangre Nueva para Nuestras Viejas Derrotas"></a>
 
 
             <div class="record-info">
@@ -1590,114 +1557,81 @@
     </p>
 
 
-    <div class="memory-grid">
+    <div class="collections">
 
-
-        <figure class="memory-item memory-large">
-
-            <img
-                src="imagenes/aficheantiguo.jpg"
-                alt="Afiche antiguo"
-            >
-
-            <figcaption>
-                ARCHIVO HISTÓRICO
-            </figcaption>
-
-        </figure>
-
-
-
-        <figure class="memory-item">
-
-            <img
-                src="imagenes/aficheantiguo2.jpg"
-                alt="Afiche antiguo"
-            >
-
-            <figcaption>
-                ARCHIVO HISTÓRICO
-            </figcaption>
-
-        </figure>
-
-
-
-        <figure class="memory-item">
-
-            <img
-                src="imagenes/prensaeuropa.jpg"
-                alt="Prensa Europa"
-            >
-
-            <figcaption>
-                PRENSA — EUROPA
-            </figcaption>
-
-        </figure>
-
-
-
-        <figure class="memory-item">
-
-            <img
-                src="imagenes/aficheeuropa1.jpg"
-                alt="Afiche Europa"
-            >
-
-            <figcaption>
-                GIRA EUROPA
-            </figcaption>
-
-        </figure>
-
-
-
-        <figure class="memory-item">
-
-            <img
-                src="imagenes/aficheeuropa2.jpg"
-                alt="Afiche Europa"
-            >
-
-            <figcaption>
-                GIRA EUROPA
-            </figcaption>
-
-        </figure>
-
-
-
-        <figure class="memory-item">
-
-            <img
-                src="imagenes/aficheeuropa3.jpg"
-                alt="Afiche Europa"
-            >
-
-            <figcaption>
-                GIRA EUROPA
-            </figcaption>
-
-        </figure>
-
-
-
-        <figure class="memory-item">
-
-            <img
-                src="imagenes/afichemexico1.jpg"
-                alt="Afiche México"
-            >
-
-            <figcaption>
-                GIRA MÉXICO
-            </figcaption>
-
-        </figure>
-
-    </div>
-
+<article class="collection">
+        <a class="collection-cover" href="imagenes/gira-europa.webp" aria-label="Abrir Gira Europa">
+            <img loading="lazy" src="imagenes/gira-europa.webp" alt="">
+            <span class="collection-meta">2022</span>
+            <strong>Gira Europa</strong>
+            <span class="collection-count">5 imágenes ↗</span>
+        </a>
+        <template><a href="imagenes/gira-europa.webp" data-caption="Afiche general de la gira europea">Afiche general de la gira europea</a>
+<a href="imagenes/prensaeuropa.jpg" data-caption="Prensa de la gira">Prensa de la gira</a>
+<a href="imagenes/aficheeuropa1.jpg" data-caption="Afiche de gira 1">Afiche de gira 1</a>
+<a href="imagenes/aficheeuropa2.jpg" data-caption="Afiche de gira 2">Afiche de gira 2</a>
+<a href="imagenes/aficheeuropa3.jpg" data-caption="Afiche de gira 3">Afiche de gira 3</a>
+</template>
+    </article>
+<article class="collection">
+        <a class="collection-cover" href="imagenes/fotopiramidesmexico.jpg" aria-label="Abrir Gira México">
+            <img loading="lazy" src="imagenes/fotopiramidesmexico.jpg" alt="">
+            <span class="collection-meta">2023</span>
+            <strong>Gira México</strong>
+            <span class="collection-count">2 imágenes ↗</span>
+        </a>
+        <template><a href="imagenes/fotopiramidesmexico.jpg" data-caption="La banda en las pirámides">La banda en las pirámides</a>
+<a href="imagenes/afichemexico1.jpg" data-caption="Afiche de la gira mexicana">Afiche de la gira mexicana</a>
+</template>
+    </article>
+<article class="collection">
+        <a class="collection-cover" href="imagenes/gira-argentina.webp" aria-label="Abrir Gira Argentina">
+            <img loading="lazy" src="imagenes/gira-argentina.webp" alt="">
+            <span class="collection-meta">Río Cuarto / San Luis</span>
+            <strong>Gira Argentina</strong>
+            <span class="collection-count">1 imagen ↗</span>
+        </a>
+        <template><a href="imagenes/gira-argentina.webp" data-caption="Afiche de Río Cuarto y San Luis">Afiche de Río Cuarto y San Luis</a>
+</template>
+    </article>
+<article class="collection">
+        <a class="collection-cover" href="imagenes/gira-peru.webp" aria-label="Abrir Gira Perú">
+            <img loading="lazy" src="imagenes/gira-peru.webp" alt="">
+            <span class="collection-meta">Barranco</span>
+            <strong>Gira Perú</strong>
+            <span class="collection-count">1 imagen ↗</span>
+        </a>
+        <template><a href="imagenes/gira-peru.webp" data-caption="Punk Rock a la Vena · Hensley Bar">Punk Rock a la Vena · Hensley Bar</a>
+</template>
+    </article>
+<article class="collection">
+        <a class="collection-cover" href="imagenes/aficheantiguo.jpg" aria-label="Abrir Afiches históricos">
+            <img loading="lazy" src="imagenes/aficheantiguo.jpg" alt="">
+            <span class="collection-meta">Archivo de la banda</span>
+            <strong>Afiches históricos</strong>
+            <span class="collection-count">2 imágenes ↗</span>
+        </a>
+        <template><a href="imagenes/aficheantiguo.jpg" data-caption="Afiche histórico 1">Afiche histórico 1</a>
+<a href="imagenes/aficheantiguo2.jpg" data-caption="Afiche histórico 2">Afiche histórico 2</a>
+</template>
+    </article>
+<article class="collection">
+        <a class="collection-cover" href="imagenes/formacion.webp" aria-label="Abrir La banda">
+            <img loading="lazy" src="imagenes/formacion.webp" alt="">
+            <span class="collection-meta">Fotografías</span>
+            <strong>La banda</strong>
+            <span class="collection-count">8 imágenes ↗</span>
+        </a>
+        <template><a href="imagenes/formacion.webp" data-caption="Retrato de la formación actual">Retrato de la formación actual</a>
+<a href="imagenes/formacion-2.webp" data-caption="La banda en la sala de ensayo">La banda en la sala de ensayo</a>
+<a href="imagenes/ensayo.webp" data-caption="Desde la batería en el ensayo">Desde la batería en el ensayo</a>
+<a href="imagenes/guitarra.webp" data-caption="Guitarra en vivo">Guitarra en vivo</a>
+<a href="imagenes/bateria.webp" data-caption="Batería en vivo">Batería en vivo</a>
+<a href="imagenes/bajo.webp" data-caption="Bajo en vivo">Bajo en vivo</a>
+<a href="imagenes/fotobanda.JPG" data-caption="Retrato de Macha Muerta">Retrato de Macha Muerta</a>
+<a href="imagenes/fotobanda2.JPG" data-caption="Macha Muerta · foto de archivo">Macha Muerta · foto de archivo</a>
+</template>
+    </article></div>
 </section>
 
 
@@ -1747,9 +1681,7 @@
 
     <h2>
 
-        HABLEMOS.<br>
-        SIGAMOS<br>
-        HACIENDO RUIDO.
+        Hablemos.
 
     </h2>
 
@@ -1758,7 +1690,7 @@
 
 
         <a
-            href="mailto:machamuerta1996@gmail.com"
+            href="mailto:machamuerta.mm@gmail.com"
             class="punk-button"
         >
 
@@ -1828,7 +1760,7 @@
     <div class="footer-logo">
 
         <img
-            src="imagenes/logo.png"
+            src="imagenes/logo-bn.webp"
             alt="Macha Muerta"
         >
 
@@ -1865,6 +1797,13 @@
 
 
 
+<dialog id="viewer" aria-labelledby="viewer-title">
+    <header><h2 id="viewer-title"></h2><button type="button" data-close aria-label="Cerrar visor">×</button></header>
+    <img id="viewer-image" alt="">
+    <div class="viewer-controls"><button type="button" data-prev aria-label="Imagen anterior">←</button>
+    <p aria-live="polite"><span id="viewer-caption"></span><small id="viewer-index"></small></p>
+    <button type="button" data-next aria-label="Imagen siguiente">→</button></div>
+</dialog>
 <script src="script.js"></script>
 
 </body>

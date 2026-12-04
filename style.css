@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Permanent+Marker&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
 
 /* =========================================================
    BASE
@@ -115,7 +115,7 @@ a {
 
     color: #e52b32;
 
-    font-family: "Permanent Marker", cursive;
+    font-family: "Courier New", monospace;
 
     font-size: 17px;
 
@@ -286,7 +286,7 @@ a {
 .hero-kicker {
     margin-top: 20px;
 
-    font-family: "Permanent Marker", cursive;
+    font-family: "Courier New", monospace;
 
     font-size: 25px;
 }
@@ -334,7 +334,7 @@ a {
 
     color: #e52b32;
 
-    font-family: "Permanent Marker", cursive;
+    font-family: "Courier New", monospace;
 
     font-size: 21px;
 
@@ -447,7 +447,7 @@ a {
 }
 
 .big-intro {
-    font-family: "Permanent Marker", cursive;
+    font-family: "Courier New", monospace;
 
     font-size: 28px;
 
@@ -583,7 +583,7 @@ a {
 .archive-highlight-text span {
     color: #e52b32;
 
-    font-family: "Permanent Marker", cursive;
+    font-family: "Courier New", monospace;
 }
 
 .archive-highlight-text h3 {
@@ -626,7 +626,7 @@ a {
 }
 
 .story-discography-text span {
-    font-family: "Permanent Marker", cursive;
+    font-family: "Courier New", monospace;
 
     font-size: 17px;
 }
@@ -688,7 +688,7 @@ a {
 }
 
 .travel-heading span {
-    font-family: "Permanent Marker", cursive;
+    font-family: "Courier New", monospace;
 
     font-size: 20px;
 }
@@ -942,7 +942,7 @@ a {
 }
 
 .video-feature-info span {
-    font-family: "Permanent Marker", cursive;
+    font-family: "Courier New", monospace;
 
     margin-bottom: 12px;
 }
@@ -1224,7 +1224,7 @@ a {
 .record-info span {
     color: #e52b32;
 
-    font-family: "Permanent Marker", cursive;
+    font-family: "Courier New", monospace;
 
     font-size: 17px;
 }
@@ -1503,7 +1503,7 @@ footer {
 
     color: #e52b32;
 
-    font-family: "Permanent Marker", cursive;
+    font-family: "Courier New", monospace;
 
     font-size: 21px;
 
