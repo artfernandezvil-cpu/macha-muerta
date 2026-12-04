@@ -69,3 +69,16 @@ section{padding-top:clamp(32px,5vw,62px);padding-bottom:14px}
 @media(min-width:941px) and (max-width:1150px){.nav-links{gap:10px;font-size:12px}}
 @media(max-width:720px){.merch-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.merch-info{padding:10px}.merch-info h3{font-size:15px}.merch-contact{padding:14px}.merch-contact .mail{font-size:13px}}
 @media(prefers-reduced-motion:reduce){.merch-photo img{transition:none}}
+
+/* Catálogo de estudio: fotografías protagonistas, un solo contacto. */
+.merch-grid{gap:clamp(12px,2vw,24px)}
+.merch-item{border:0;background:transparent}
+.merch-photo{border:1px solid #242424;box-shadow:none}
+.merch-photo img{aspect-ratio:1;object-fit:cover}
+.merch-info{padding:12px 0 4px;gap:4px}
+.merch-info h3{font-size:clamp(15px,1.7vw,19px)}
+.merch-info p{margin:0}
+.merch-note{font-size:11px;color:var(--muted);margin-top:12px}
+.merch-contact{margin-top:18px;padding:15px 0;border-left:0;border-top:1px solid var(--line);background:transparent;display:block}
+.merch-contact p{margin:0;font-size:15px;color:var(--ink)}
+.merch-contact a{font-weight:700;overflow-wrap:anywhere}
