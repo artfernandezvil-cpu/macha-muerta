@@ -50,3 +50,22 @@ section{padding-top:clamp(32px,5vw,62px);padding-bottom:14px}
 @media(min-width:721px) and (max-width:940px){nav{flex-wrap:wrap;padding-block:8px;gap:8px}.nav-links{flex-wrap:wrap;gap:8px 14px}html{scroll-padding-top:108px}}
 @media(max-width:720px){section{padding-top:32px}.heading{padding-bottom:14px}.story>img{width:100%;max-width:450px}.contact-actions{gap:8px}#video-viewer{padding:10px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}
+
+/* Catálogo de merchandising: fotografías reales y contacto directo. */
+.merch-intro{color:var(--muted);font-size:15px;margin:0 0 20px}
+.merch-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.merch-item{min-width:0;display:flex;flex-direction:column;border:1px solid var(--line);background:var(--paper)}
+.merch-photo{display:block;overflow:hidden;cursor:zoom-in;background:#181818}
+.merch-photo img{width:100%;height:auto;aspect-ratio:1000/850;object-fit:contain;transition:transform .2s ease}
+.merch-photo:hover img{transform:scale(1.035)}
+.merch-info{padding:13px;display:flex;flex:1;flex-direction:column;align-items:flex-start;gap:7px}
+.merch-info h3{font-size:17px;letter-spacing:-.035em;line-height:1.15}
+.merch-info p{font-size:13px;color:var(--muted);margin-bottom:5px}
+.merch-query{margin-top:auto;display:inline-flex;align-items:center;min-height:44px;padding:8px 0;font-size:12px;font-weight:750;text-decoration:none;border-top:1px solid var(--line);width:100%}
+.merch-query:hover{color:#a11a15;text-decoration:underline}
+.merch-contact{border-left:4px solid var(--red);background:#e6e3d9;margin-top:20px;padding:18px;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.merch-contact h3{font-size:20px;letter-spacing:-.035em}.merch-contact p{font-size:14px;color:#48443f;margin-top:4px}
+.merch-contact .mail{font-size:14px;overflow-wrap:anywhere;max-width:100%}
+@media(min-width:941px) and (max-width:1150px){.nav-links{gap:10px;font-size:12px}}
+@media(max-width:720px){.merch-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.merch-info{padding:10px}.merch-info h3{font-size:15px}.merch-contact{padding:14px}.merch-contact .mail{font-size:13px}}
+@media(prefers-reduced-motion:reduce){.merch-photo img{transition:none}}

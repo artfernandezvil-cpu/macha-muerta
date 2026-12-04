@@ -29,12 +29,12 @@ function showSlide(offset = 0) {
     document.querySelector("#viewer-index").textContent = slides.length > 1 ? (current + 1) + " / " + slides.length : "";
     previous.hidden = next.hidden = slides.length === 1;
 }
-document.querySelectorAll(".collection-cover, .record-cover, .gig-poster").forEach(link => {
+document.querySelectorAll(".collection-cover, .record-cover, .gig-poster, .merch-photo").forEach(link => {
     link.addEventListener("click", event => {
         if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
         event.preventDefault();
         const group = link.closest(".collection");
-        const title = group ? group.querySelector("strong").textContent : link.querySelector("img").alt;
+        const title = group ? group.querySelector("strong").textContent : (link.closest(".merch-item")?.querySelector("h3").textContent || link.querySelector("img").alt);
         slides = group ? Array.from(group.querySelector("template").content.querySelectorAll("a"), a => ({
             href: a.getAttribute("href"), caption: a.dataset.caption
         })) : [{href: link.href, caption: link.closest("article").querySelector(".record-info span")?.textContent.trim() || title}];
